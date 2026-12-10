@@ -159,6 +159,7 @@ GO
 SELECT *FROM vw_HospitalSurvey
 
 /********************************************************************************************************************************************************************
+Step 5: Create stored procedure
 Create stored procedure usp_Hospital_RatingsByFacility_Show with parameters rating, recommendation, hospital, and state
 ********************************************************************************************************************************************************************/
 
