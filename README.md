@@ -1,19 +1,8 @@
 # Hospital-Survey-Analysis
 Built to demonstrate an end to end analytics workflow from raw market data preparation to stakeholder ready reporting this project tracks pricing, inventory, liquidity, and geographic market performance throughout the US using MS SQL Server, Power BI, and SSRS Report Builder.
 ## Previews
-### Power BI dashboard filtered on Kentucky illustrating low rating, recommendation, and location.
-<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/6cfe938c-af3c-4d07-9f2f-a19cd4181674" />
-
-
-### Power BI cross report of 'DEACONESS HENDERSON HOSPITAL' 
-<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/8143db23-79f4-4d4f-be15-6d44cfd6bfd7" />
-
-
-### Map summary of houses sold in 2024 for all residential property types.
-<img width="1645" height="961" alt="image" src="https://github.com/user-attachments/assets/8a196622-a207-4c4e-b31e-7eccaf009cde" />
-
-### Detailed report of all residential housing data in Florida for June 2024.
-<img width="1563" height="1020" alt="image" src="https://github.com/user-attachments/assets/66d1a01d-28f5-4bdd-926c-1aed878b565c" />
+### Power BI dashboard illustrating low rating, recommendation, and location
+<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/44e7c911-363b-46f0-9c89-ea0cca0467f9" />
 
 
 ## Overview
@@ -25,11 +14,14 @@ Housing markets change quickly. Buyers, sellers, investors, and business leaders
 - Time Period : 1/1/2012 - 5/1/2024
 - Geography type : Neighborhood All
 
-## Tools Used
+## Technology Details
 
-- Microsoft SQL Server for data cleaning, transformation, modeling, stored procedures, and KPI calculations
-- Power BI for interactive dashboards, geographic analysis, drill through reporting
-- SSRS Report Builder for paginated reports for print-ready, parameter driven market summaries
+| **Aspect** | **Details** |
+|-------------|-------------|
+| **Tools Used** | MS SQL Server, Power BI |
+| **Visual Types** | Map Visual, Clustered Column Chart, Card Visuals, Pie Chart |
+| **Data Source** | [Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey dataset](https://catalog.data.gov/dataset/outpatient-and-ambulatory-surgery-consumer-assessment-of-healthcare-providers-and-systems--0097d?from_hint=eyJzb3J0IjoibGFzdF9oYXJ2ZXN0ZWRfZGF0ZSIsInEiOiJoZWFsdGhjYXJlIiwic3BhdGlhbF9maWx0ZXIiOiIiLCJvcmdfc2x1ZyI6ImhocyJ9) |
+| **Purpose** | To analyze hospital survey results to improve facilities and increase better ratings |
 
 ## Data Understanding
 
