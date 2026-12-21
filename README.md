@@ -8,38 +8,28 @@ Built to demonstrate an end to end analytics workflow from raw market data prepa
 ## Overview
 Housing markets change quickly. Buyers, sellers, investors, and business leaders need a reliable way to monitor market conditions and identify changes before they become obvious. This project aims to display housing trends across the United States, ranging from state to city to neighborhood, allowing investors to indicate price changes, market liquidity, and housing performance between the years 2012-2024.
 
-## Data Source
-
-- [Redfin Housing Market Tracker](https://www.redfin.com/news/data-center/downloads/)
-- Time Period : 1/1/2012 - 5/1/2024
-- Geography type : Neighborhood All
-
 ## Technology Details
 
 | **Aspect** | **Details** |
 |-------------|-------------|
 | **Tools Used** | MS SQL Server, Power BI |
 | **Visual Types** | Map Visual, Clustered Column Chart, Card Visuals, Pie Chart |
-| **Data Source** | [Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) survey dataset](https://catalog.data.gov/dataset/outpatient-and-ambulatory-surgery-consumer-assessment-of-healthcare-providers-and-systems--0097d?from_hint=eyJzb3J0IjoibGFzdF9oYXJ2ZXN0ZWRfZGF0ZSIsInEiOiJoZWFsdGhjYXJlIiwic3BhdGlhbF9maWx0ZXIiOiIiLCJvcmdfc2x1ZyI6ImhocyJ9) |
-| **Purpose** | To analyze hospital survey results to improve facilities and increase better ratings |
+| **Data Source** | [Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) dataset](https://catalog.data.gov/dataset/outpatient-and-ambulatory-surgery-consumer-assessment-of-healthcare-providers-and-systems--0097d?from_hint=eyJzb3J0IjoibGFzdF9oYXJ2ZXN0ZWRfZGF0ZSIsInEiOiJoZWFsdGhjYXJlIiwic3BhdGlhbF9maWx0ZXIiOiIiLCJvcmdfc2x1ZyI6ImhocyJ9) |
+| **Purpose** | To analyze hospital survey results to improve facilities and provide better service |
 
 ## Data Understanding
 
-- `PERIOD_BEGIN` : The beginning start date of the 90 day period.
-- `REGION` : The region in which the home is located.
-- `CITY` : The city in which the home is located.
-- `STATE` : The state in which the home is located.
-- `PROPERTY_TYPE` : The type of property a home is classified as.
-- `MEDIAN_SALE-PRICE` : The median final sale price of homes that closed during a given time period.
-- `MEDIAN_SALE_PRICE_YOY` : The growth of the median sale price.
-- `TOTAL_HOMES_SOLD` : The total sum of closed home sales during a given period. A home is counted based on the date the sale closed–not the date it went under contract.
-- `TOTAL_HOMES_SOLD_YOY` : The growth of total homes sold.
-- `TOTAL_NEW_LISTING` : The total sum of homes newly listed for sale during a given period. A home is counted when it appears as available for sale
-- `NEW_LISTINGS_YOY` : The growth of total new listings.
-- `TOTAL_HOMES_AVAILABLE` : The total sum of homes available for sale on the final day of a given period. This represents an end-of-period snapshot, differentiating it from “active listings,” which captures the total number of homes that were for sale at any point in the period. Homes on the market for more than one year are excluded.
-- `INVENTORY_YOY` : The growth of total homes available.
-- `MEDIAN_DOM` : For homes that went under contract during a given period, the median number of days they were listed for before going under contract. Homes on the market for more than one year are excluded.
-- `MEDIAN_DOM_YOY` : The growth of median days on market.
+- `Facility_Name` : The name of the facility.
+- `Address` : The address for the facility.
+- `City_Town` : The city or town in which the facility is located.
+- `County_Parish` : The county in which the facility is located.
+- `State` : The state in which the facility is located.
+- `ZIP_Code` : The zip code in which the facility is located in.
+- `OAS_CAHPS_Question` : The survey question asked to patients regarding a facility.
+- `OAS_CAHPS_Answer_Description` : The answer description of a patients response to a survey question.
+- `OAS_CAHPS_Answer_Percent` : The percentage of patients that inclined towards a certain answer.
+- `Number_of_Completed_Surveys` : The total number of completed surveys from a facility.
+- `Survey_Response_Rate_Percent` : The response rate for surveys from a facility.
 
 ## SQL Query
 * Data preparation
