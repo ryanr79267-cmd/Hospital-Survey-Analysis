@@ -1,12 +1,12 @@
 # Hospital-Survey-Analysis
-Built to demonstrate an end to end analytics workflow from raw market data preparation to stakeholder ready reporting this project tracks pricing, inventory, liquidity, and geographic market performance throughout the US using MS SQL Server, Power BI, and SSRS Report Builder.
+Created to investigate and analyze survey feedback regarding healthcare facilities around the U.S in order to defer the lowest rated facilities and what services can be improved. Utilizes tools such as MS SQL Server and Power BI.
 ## Previews
 ### Power BI dashboard illustrating low rating, recommendation, and location
 <img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/44e7c911-363b-46f0-9c89-ea0cca0467f9" />
 
 
 ## Overview
-Housing markets change quickly. Buyers, sellers, investors, and business leaders need a reliable way to monitor market conditions and identify changes before they become obvious. This project aims to display housing trends across the United States, ranging from state to city to neighborhood, allowing investors to indicate price changes, market liquidity, and housing performance between the years 2012-2024.
+
 
 ## Technology Details
 
@@ -33,8 +33,9 @@ Housing markets change quickly. Buyers, sellers, investors, and business leaders
 
 ## SQL Query
 * Data preparation
-  * Import raw data into SQL Server as neighborhood_market_tracker.
-  * Explore data to discover type and length.
+  * Import raw data into SQL Server as OQR_OAS_CAHPS_BY_HOSPITAL table.
+  * Create OAS_CAHPS_Hospital_Survey table as a copy of OQR_OAS_CAHPS_BY_HOSPITAL table by inserting its data into OAS_CAHPS_Hospital_Survey table.
+  * Explore OAS_CAHPS_Hospital_Survey table to discover duplicates, inconsistencies, and replace null values.
   * Create a new table as neighborhood_market_tracker_prod with appropriate types and lengths.
   * Insert data while turning empty data into nulls in order to produce accurate results while averaging.
 * Stored Procedure Techniques
