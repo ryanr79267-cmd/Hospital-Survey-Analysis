@@ -1,16 +1,17 @@
 # Hospital-Survey-Analysis
-Created to investigate and analyze survey feedback regarding healthcare facilities around the U.S in order to defer the lowest rated facilities and what services can be improved. Utilizes tools such as MS SQL Server and Power BI.
+Created to investigate and analyze survey feedback regarding healthcare facilities around the U.S in order to defer the lowest rated facilities and what services can be improved. Utilizes technologies such as MS SQL Server and Power BI.
 ## Preview
 ### Power BI dashboard illustrating low rating, recommendation, and location
-<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/44e7c911-363b-46f0-9c89-ea0cca0467f9" />
+<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/5dce34e5-9356-4420-8e89-26735edd5522" />
 
 
 ## Overview
 
+The Hospital Survey Dashboard provides a survey analysis of the Outpatient and Ambulatory Surgery Consumer Assessment of Healthcare Providers and Systems (OAS CAHPS) dataset to assist hospitals in narrowing down their core issues when it comes to service and healthcare in order to improve not only their own service but also ratings and recommendations as well. This dashboard encapsulates hospitals across the U.S on a map based on the survey sizes and rates, while also displaying the lowest rated hospitals and recommendation percentage. This dashboard allows for drill throughs on the lowest rated hospitals to show deeper details regarding the selected hospital that further drive analysis.
 
 ## Technology Details
 
-| **Aspect** | **Details** |
+| **Item** | **Details** |
 |-------------|-------------|
 | **Tools Used** | MS SQL Server, Power BI |
 | **Visual Types** | Map Visual, Clustered Column Chart, Card Visuals, Pie Chart |
@@ -48,6 +49,10 @@ Created to investigate and analyze survey feedback regarding healthcare faciliti
   * Case when statements in where statement for filtering based on parameters to account for null parameters.
 
 ## Power BI Dashboard
+<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/562111cc-c413-405c-9824-0730f2ecc15d" />
+
+<img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/d668e53e-66f2-4899-af35-38c0b680416d" />
+
 * Features
   * Interactive map visual that allows state, county, and facility drill-down.
   * Number of surveys and survey response rate displayed in map tooltip
