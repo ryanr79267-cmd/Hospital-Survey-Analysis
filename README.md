@@ -49,8 +49,10 @@ The Hospital Survey Dashboard provides a survey analysis of the Outpatient and A
   * Case when statements in where statement for filtering based on parameters to account for null parameters.
 
 ## Power BI Dashboard
+### Hospital Survey Dashboard
 <img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/562111cc-c413-405c-9824-0730f2ecc15d" />
 
+### Deaconess Henderson Hospital Cross-report
 <img width="2000" height="1146" alt="image" src="https://github.com/user-attachments/assets/d668e53e-66f2-4899-af35-38c0b680416d" />
 
 * Features
